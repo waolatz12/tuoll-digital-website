@@ -53,7 +53,7 @@ Ensure you have the following installed:
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+git clone https://github.com/waolatz12/tuoll-digital-website.git
 ```
 
 Navigate into the project directory:
