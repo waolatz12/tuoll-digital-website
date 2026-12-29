@@ -1,8 +1,66 @@
-﻿# Tuoll Digital
+﻿# Tuoll Digital — Official Website
 
-Marketing website for Tuoll Digital, built with React, Vite, Tailwind CSS 4, and JavaScript.
+The official website of **Tuoll Digital**, a technology and digital solutions company helping businesses simplify operations, improve productivity, and grow through practical technology solutions.
 
-## Getting started
+🌐 **Website:** [https://tuolldigital.com](https://tuolldigital.com)
+
+## About Tuoll Digital
+
+Tuoll Digital works with startups, small and medium-sized businesses, and growing organizations worldwide to turn business ideas and operational challenges into effective digital solutions.
+
+Our goal is to make technology practical, accessible, and valuable to businesses.
+
+## Our Services
+
+- **Website Development** — Modern, responsive, and user-friendly websites.
+- **Custom Software Development** — Tailored software and web applications for business needs.
+- **Business Process Automation** — Streamlining repetitive tasks and workflows.
+- **System Integration** — Connecting business applications and services.
+- **AI Integration** — Exploring practical AI-powered solutions for business operations.
+
+## About This Project
+
+This repository contains the source code for the Tuoll Digital business website.
+
+The website is designed to:
+
+- Establish Tuoll Digital's online presence.
+- Communicate the company's services and value proposition.
+- Showcase projects and development capabilities.
+- Provide prospective clients with a way to make enquiries.
+- Serve as a platform for connecting with potential clients worldwide.
+
+## Technology Stack
+
+- **React** — Frontend library.
+- **Vite** — Development server and build tool.
+- **Tailwind CSS** — Styling and responsive UI development.
+- **JavaScript** — Application functionality.
+- **Lucide React** — Icons.
+
+## Getting Started
+
+### Prerequisites
+
+Ensure you have the following installed:
+
+- [Node.js](https://nodejs.org/)
+- npm (included with Node.js)
+- Git
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+```
+
+Navigate into the project directory:
+
+```bash
+cd YOUR_REPOSITORY
+```
 
 Install dependencies:
 
@@ -10,40 +68,58 @@ Install dependencies:
 npm install
 ```
 
-Run the development server:
+Start the development server:
 
 ```bash
 npm run dev
 ```
 
-Build for production:
+Open the local URL displayed in your terminal to view the website.
+
+### Production Build
+
+To generate an optimized production build:
 
 ```bash
 npm run build
 ```
 
-Preview the production build:
+To preview the production build locally:
 
 ```bash
 npm run preview
 ```
 
-## Contact form (Web3Forms)
+## Project Structure
 
-The contact form submits to [Web3Forms](https://web3forms.com) from the frontend (no custom backend).
-
-1. Create a Web3Forms account at https://web3forms.com.
-2. Generate an access key and verify the receiving email address in your Web3Forms dashboard (the destination inbox is configured there).
-3. Create a local `.env` file in the project root and add your key:
-
-```env
-VITE_WEB3FORMS_ACCESS_KEY=your_access_key_here
+```text
+tuoll-digital/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── sections/
+│   ├── pages/
+│   ├── constants/
+│   ├── App.jsx
+│   └── main.jsx
+├── index.html
+├── package.json
+└── README.md
 ```
 
-4. Restart the dev server after changing environment variables.
+*Note: The structure above is illustrative. Update it to reflect the actual project directories.*
 
-Notes:
-- `.env` is ignored by Git; do not commit real keys.
-- See `.env.example` for the required variable name.
-- If the key is missing, the form shows a clear configuration error instead of silently failing.
-- The form includes a honeypot field and uses Web3Forms-supported spam protection (no SMTP/private credentials in frontend code).
+## Contact
+
+**Tuoll Digital**
+
+- Website: [https://tuolldigital.com](https://tuolldigital.com)
+- Email: tuolldigital@gmail.com
+- LinkedIn: [Tuoll Digital](https://www.linkedin.com/company/tuoll-digital/)
+
+For business enquiries, project collaborations, or partnership opportunities, please get in touch.
+
+---
+
+**Tuoll Digital — Building Digital Solutions That Move Businesses Forward.**
