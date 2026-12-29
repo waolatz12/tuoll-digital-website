@@ -75,7 +75,7 @@ export default function Home() {
           </div>
           <div className="mt-14 grid gap-6 lg:grid-cols-3">
             {projects.map((project) => (
-              <PortfolioCard key={project.title} {...project} />
+              <PortfolioCard key={project.slug || project.name} {...project} />
             ))}
           </div>
         </Container>

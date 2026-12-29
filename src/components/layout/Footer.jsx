@@ -1,5 +1,6 @@
 ﻿import { Link } from 'react-router-dom'
 import { Mail, ArrowUpRight } from 'lucide-react'
+import LinkedInIcon from '../ui/LinkedInIcon'
 import { navLinks } from '../../data/navigation'
 import { services } from '../../data/services'
 import Container from './Container'
@@ -20,13 +21,25 @@ export default function Footer() {
               We help businesses simplify operations, reduce repetitive manual work, and improve
               productivity through custom software and intelligent automation.
             </p>
-            <a
-              href="mailto:hello@tuolldigital.com"
-              className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-slate-200 transition-colors hover:text-brand-400"
-            >
-              <Mail size={16} aria-hidden="true" className="text-brand-400" />
-              hello@tuolldigital.com
-            </a>
+            <div className="mt-6 flex flex-col items-start gap-3">
+              <a
+                href="mailto:hello@tuolldigital.com"
+                className="inline-flex items-center gap-2 text-sm font-medium text-slate-200 transition-colors hover:text-brand-400"
+              >
+                <Mail size={16} aria-hidden="true" className="text-brand-400" />
+                hello@tuolldigital.com
+              </a>
+              <a
+                href="https://www.linkedin.com/company/tuoll-digital/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 text-sm font-medium text-slate-200 transition-colors hover:text-brand-400"
+                aria-label="Visit Tuoll Digital on LinkedIn (opens in a new tab)"
+              >
+                <LinkedInIcon size={16} className="text-brand-400" />
+                LinkedIn
+              </a>
+            </div>
           </div>
 
           <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-8">

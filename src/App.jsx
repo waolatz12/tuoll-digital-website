@@ -1,7 +1,10 @@
 ﻿import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import Layout from './components/layout/Layout'
 import Home from './pages/Home'
-import { Services, Portfolio, About, Contact } from './pages/Placeholders'
+import Services from './pages/Services'
+import Portfolio from './pages/Portfolio'
+import About from './pages/About'
+import Contact from './pages/Contact'
 
 function NotFound() {
   return (

@@ -1,26 +1,65 @@
 ﻿export const projects = [
   {
-    title: 'Operations Dashboard',
-    category: 'Web Application',
-    description:
-      'A unified dashboard that gave a growing team real-time visibility into operations, replacing scattered spreadsheets with one source of truth.',
-    result: '40% less manual reporting',
-    tags: ['React', 'API', 'Automation'],
-  },
-  {
-    title: 'Workflow Automation Suite',
-    category: 'Automation',
-    description:
-      'An end-to-end automation system that handled approvals, notifications, and data handoffs across departments with minimal human input.',
-    result: 'Hours saved every week',
-    tags: ['Integrations', 'Workflows', 'Backend'],
-  },
-  {
-    title: 'Customer Service Platform',
-    category: 'AI Integration',
-    description:
-      'A smart support platform with AI-assisted responses and integrated customer data, helping a service team resolve requests faster.',
-    result: 'Faster response times',
-    tags: ['AI', 'Web App', 'Integrations'],
+    slug: 'inventmap',
+    name: 'InventMap',
+    category: 'Inventory Management Software & REST API',
+    status: 'In development',
+    summary:
+      'A multi-tenant inventory management platform designed to help businesses manage products, stock, warehouses, and day-to-day inventory operations.',
+    overview:
+      'InventMap is an API-first internal business management platform currently being developed to help organizations keep track of their products, warehouses, stock levels, and related operations in one place. It is built as a multi-tenant system—allowing multiple businesses to operate securely within the same platform with their own data and teams. It is a business operations tool, not an e-commerce store.',
+    problem:
+      'Many growing businesses still manage stock using spreadsheets, notebooks, or disconnected tools. That makes it easy to lose track of stock levels, mix up warehouse records, share prices inconsistently, or give team members more access than they should have. When purchasing, sales, and warehouse teams are not working from the same information, avoiding stockouts and reconciling records becomes much harder.',
+    solution:
+      'InventMap is being built as a centralized inventory management platform with a structured REST API at its core. Each business can create its own organization, operate multiple warehouses, and manage team members with clear roles and permissions. By recording inventory as a set of controlled business operations rather than manual edits, InventMap aims to give owners and managers reliable visibility and a solid foundation that other applications can connect to.',
+    targetUsers: [
+      'Business owners',
+      'Administrators',
+      'Inventory managers',
+      'Warehouse staff',
+      'Sales staff',
+      'Procurement officers',
+    ],
+    keyCapabilities: [
+      'Organizations and multi-tenant workspaces',
+      'Multiple warehouses per business',
+      'Products and inventory records',
+      'Stock movements and warehouse transfers',
+      'Purchase orders, suppliers, and receiving',
+      'Sales orders, customers, and fulfillment',
+      'Employees, roles, and permissions',
+      'Inventory and operational reports',
+    ],
+    completedFeatures: [
+      'User registration with automatic organization (company) creation',
+      'API authentication with login, logout, and current-user endpoints (Laravel Sanctum tokens)',
+      'Email verification endpoint with signed-link validation',
+      'Multi-organization membership: users can belong to multiple organizations and view their organizations, roles, and permissions',
+      'Organization context validation and tenant membership checks (via request header verification)',
+      'Role and permission foundation with seeded permissions (products, inventory, transfers, orders, reports, etc.)',
+      'Database structure for core inventory entities (companies, products, categories, product variants, warehouses, and inventory records)',
+      'Feature test coverage for organization membership and permissions retrieval',
+    ],
+    plannedFeatures: [
+      'Full product catalog management endpoints and workflows',
+      'Stock receiving, deductions, adjustments, and stock movement history',
+      'Multi-warehouse stock transfers and approval workflows',
+      'Suppliers, purchase orders, and purchase receiving',
+      'Customers, sales orders, and order fulfillment',
+      'Employee invitation and team management workflows',
+      'Inventory and operational reporting module',
+      'Customer-facing application interface and production deployment',
+    ],
+    technologies: ['PHP', 'Laravel', 'MySQL', 'REST APIs', 'Laravel Sanctum'],
+    contribution: [
+      'Product planning and domain modeling for multi-tenant inventory operations',
+      'Backend architecture and REST API design (PHP / Laravel)',
+      'Database schema design for organizations, products, warehouses, and stock records',
+      'Authentication, organization membership, and role-based permission setup',
+      'Writing feature tests to verify organization and permission behavior',
+    ],
+    note: 'Verified against the InventMap codebase: core identity, authentication, and organization foundations are in place, while inventory domain modules and the user interface are still being developed. Not yet deployed.',
+    image: null,
+    liveUrl: null,
   },
 ]

@@ -1,32 +1,49 @@
-# React + TypeScript + Vite
+﻿# Tuoll Digital
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Marketing website for Tuoll Digital, built with React, Vite, Tailwind CSS 4, and JavaScript.
 
-Currently, two official plugins are available:
+## Getting started
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Install dependencies:
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Run the development server:
+
+```bash
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+Preview the production build:
+
+```bash
+npm run preview
+```
+
+## Contact form (Web3Forms)
+
+The contact form submits to [Web3Forms](https://web3forms.com) from the frontend (no custom backend).
+
+1. Create a Web3Forms account at https://web3forms.com.
+2. Generate an access key and verify the receiving email address in your Web3Forms dashboard (the destination inbox is configured there).
+3. Create a local `.env` file in the project root and add your key:
+
+```env
+VITE_WEB3FORMS_ACCESS_KEY=your_access_key_here
+```
+
+4. Restart the dev server after changing environment variables.
+
+Notes:
+- `.env` is ignored by Git; do not commit real keys.
+- See `.env.example` for the required variable name.
+- If the key is missing, the form shows a clear configuration error instead of silently failing.
+- The form includes a honeypot field and uses Web3Forms-supported spam protection (no SMTP/private credentials in frontend code).
