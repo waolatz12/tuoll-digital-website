@@ -8,7 +8,7 @@ The official website of **Tuoll Digital**, a technology and digital solutions co
 
 Tuoll Digital works with startups, small and medium-sized businesses, and growing organizations worldwide to turn business ideas and operational challenges into effective digital solutions.
 
-Our goal is to make technology practical, accessible, and valuable to businesses.
+Our goal is to make technology practical, accessible, and valuable to businesses, regardless of niche or industry.
 
 ## Our Services
 
