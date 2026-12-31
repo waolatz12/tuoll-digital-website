@@ -83,8 +83,8 @@ export default function HeroIllustration({ className = '' }) {
         <circle cx="320" cy="210" r="62" fill="#0F172A" stroke="#3B82F6" strokeOpacity="0.25" />
         <circle cx="320" cy="210" r="62" stroke="#3B82F6" strokeOpacity="0.15" strokeWidth="12" className="pulse-ring" />
         <circle cx="320" cy="210" r="46" fill="url(#hi-card)" stroke="#3B82F6" strokeOpacity="0.45" strokeWidth="1.5" />
-        <path d="M305 210 L315 220 L337 198" stroke="#60A5FA" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
-        <text x="320" y="244" textAnchor="middle" fontSize="9" fill="#94A3B8" fontFamily="DM Sans, sans-serif" letterSpacing="1">AUTOMATED</text>
+        <path d="M304 202 L314 212 L336 190" stroke="#60A5FA" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+        <text x="320" y="232" textAnchor="middle" fontSize="9" fill="#94A3B8" fontFamily="DM Sans, sans-serif">AUTOMATED</text>
       </g>
 
       {/* top mini card */}
@@ -99,13 +99,12 @@ export default function HeroIllustration({ className = '' }) {
       {/* right result card */}
       <g className="float-slower">
         <rect x="410" y="160" width="96" height="100" rx="14" fill="url(#hi-card)" stroke="#24304A" />
-        <text x="426" y="184" fontSize="8" fill="#94A3B8" fontFamily="DM Sans, sans-serif">Productivity</text>
-        <rect x="426" y="196" width="10" height="36" rx="3" fill="#1E3A5F" />
-        <rect x="440" y="188" width="10" height="44" rx="3" fill="#2563EB" fillOpacity="0.7" />
-        <rect x="454" y="178" width="10" height="54" rx="3" fill="#3B82F6" />
-        <rect x="468" y="170" width="10" height="62" rx="3" fill="#60A5FA" />
-        <circle cx="489" cy="176" r="10" fill="#22C55E" fillOpacity="0.15" />
-        <path d="M485 176 L488 179 L494 173" stroke="#4ADE80" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" />
+        <rect x="426" y="204" width="10" height="36" rx="3" fill="#1E3A5F" />
+        <rect x="440" y="196" width="10" height="44" rx="3" fill="#2563EB" fillOpacity="0.7" />
+        <rect x="454" y="186" width="10" height="54" rx="3" fill="#3B82F6" />
+        <rect x="468" y="178" width="10" height="62" rx="3" fill="#60A5FA" />
+        <circle cx="489" cy="182" r="10" fill="#22C55E" fillOpacity="0.15" />
+        <path d="M485 182 L488 185 L494 179" stroke="#4ADE80" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" />
       </g>
 
       {/* decorative sparkles */}
