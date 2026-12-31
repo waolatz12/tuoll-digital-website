@@ -3,6 +3,7 @@ import Container from '../components/layout/Container'
 import SectionHeading from '../components/ui/SectionHeading'
 import LinkedInIcon from '../components/ui/LinkedInIcon'
 import ContactForm from '../components/contact/ContactForm'
+import Reveal from '../components/ui/Reveal'
 
 const contactPoints = [
   {
@@ -36,16 +37,22 @@ const contactPoints = [
 
 export default function Contact() {
   return (
-    <section className="section-padding">
-      <Container>
-        <SectionHeading
-          eyebrow="Contact"
-          title="Let's build something better"
-          description="Tell us about your goals and we'll help you find the right solution. No pressure, no jargon—just a clear conversation."
-        />
+    <section className="relative overflow-hidden section-padding">
+      <div className="pointer-events-none absolute inset-0" aria-hidden="true">
+        <div className="absolute inset-0 bg-grid opacity-40" />
+        <div className="ambient-drift absolute -top-32 right-[8%] h-[420px] w-[620px] rounded-full bg-brand-500/10 blur-3xl" />
+      </div>
+      <Container className="relative">
+        <Reveal>
+          <SectionHeading
+            eyebrow="Contact"
+            title="Let's build something better"
+            description="Tell us about your goals and we'll help you find the right solution. No pressure, no jargon—just a clear conversation."
+          />
+        </Reveal>
 
         <div className="mt-14 grid gap-8 lg:grid-cols-12 lg:gap-10">
-          <div className="lg:col-span-4">
+          <Reveal className="lg:col-span-4">
             <div className="rounded-2xl border border-ink-700/80 bg-ink-900/40 p-7">
               <p className="text-sm font-semibold uppercase tracking-[0.18em] text-brand-400">Get in touch</p>
               <h2 className="mt-4 text-2xl font-semibold tracking-tight text-slate-50">
@@ -92,11 +99,11 @@ export default function Contact() {
                 We focus on solutions that fit your operations and deliver measurable value—without unnecessary complexity.
               </p>
             </div>
-          </div>
+          </Reveal>
 
-          <div className="lg:col-span-8">
+          <Reveal delay={80} className="lg:col-span-8">
             <ContactForm />
-          </div>
+          </Reveal>
         </div>
       </Container>
     </section>

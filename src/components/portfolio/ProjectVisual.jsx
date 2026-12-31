@@ -11,6 +11,39 @@
     )
   }
 
+  if (project.kind === 'professional-contribution') {
+    return (
+      <div className="relative overflow-hidden rounded-2xl border border-ink-700/80 bg-gradient-to-br from-ink-900 via-ink-950 to-violet-500/[0.06] p-7 sm:p-10">
+        <div className="pointer-events-none absolute inset-0 bg-grid opacity-30" aria-hidden="true" />
+        <div className="pointer-events-none absolute -right-12 -top-12 h-48 w-48 rounded-full bg-violet-400/10 blur-3xl" aria-hidden="true" />
+        <div className="relative flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <span className="inline-flex rounded-full bg-violet-400/10 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-violet-300 ring-1 ring-violet-400/20">
+              Neutral visual placeholder
+            </span>
+            <p className="mt-4 font-heading text-2xl font-semibold tracking-tight text-slate-100 sm:text-3xl">
+              {project.name}
+            </p>
+            <p className="mt-2 max-w-md text-sm leading-6 text-slate-400">
+              {project.category}. No product screenshots, logos, or confidential internal screens are shown.
+            </p>
+          </div>
+          <div className="flex flex-shrink-0 items-center gap-3" aria-hidden="true">
+            {['API', 'Workflow', 'Data'].map((label, i) => (
+              <div key={label} className="flex items-center gap-3">
+                <div className="rounded-xl border border-ink-700 bg-ink-900/80 px-3.5 py-3 text-center">
+                  <span className="text-[11px] font-medium tracking-wide text-slate-300">{label}</span>
+                  <div className={`mx-auto mt-2 h-1 w-8 rounded-full ${i === 1 ? 'bg-violet-400/70' : 'bg-brand-400/60'}`} />
+                </div>
+                {i < 2 ? <span className="h-px w-4 bg-ink-700" /> : null}
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    )
+  }
+
   return (
     <div className="relative overflow-hidden rounded-2xl border border-ink-700/80 bg-ink-950 shadow-2xl shadow-black/30">
       <div className="flex items-center justify-between border-b border-ink-700/80 bg-ink-900 px-5 py-3">

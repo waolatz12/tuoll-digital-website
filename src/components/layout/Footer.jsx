@@ -6,9 +6,9 @@ import { services } from '../../data/services'
 import Container from './Container'
 import logo from '../../assets/logo.svg'
 
-export default function Footer() {
-  const year = new Date().getFullYear()
+const year = new Date().getFullYear()
 
+export default function Footer() {
   return (
     <footer className="border-t border-ink-700/70 bg-ink-950">
       <Container className="py-16 md:py-20">
@@ -93,8 +93,8 @@ export default function Footer() {
         </div>
 
         <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-ink-700/70 pt-8 sm:flex-row sm:items-center">
-          <p className="text-sm text-slate-500">&copy; {year} Tuoll Digital. All rights reserved.</p>
-          <p className="text-sm text-slate-500">Built for clarity, efficiency, and growth.</p>
+          <p className="text-sm text-slate-400">&copy; {year} Tuoll Digital. All rights reserved.</p>
+          <p className="text-sm text-slate-400">Built for clarity, efficiency, and growth.</p>
         </div>
       </Container>
     </footer>

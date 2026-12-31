@@ -7,18 +7,21 @@ import Button from '../ui/Button'
 import logo from '../../assets/logo.svg'
 
 export default function Navbar() {
-  const [open, setOpen] = useState(false)
+  const [openState, setOpenState] = useState({ open: false, pathname: '' })
   const [scrolled, setScrolled] = useState(false)
   const location = useLocation()
+  const open = openState.open && openState.pathname === location.pathname
 
-  useEffect(() => {
-    setOpen(false)
-  }, [location.pathname])
+  const toggleMenu = () =>
+    setOpenState((prev) => ({
+      open: !(prev.open && prev.pathname === location.pathname),
+      pathname: location.pathname,
+    }))
 
   useEffect(() => {
     if (!open) return
     const onKey = (e) => {
-      if (e.key === 'Escape') setOpen(false)
+      if (e.key === 'Escape') setOpenState((prev) => ({ ...prev, open: false }))
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
@@ -75,7 +78,7 @@ export default function Navbar() {
             aria-label={open ? 'Close menu' : 'Open menu'}
             aria-expanded={open}
             aria-controls="mobile-nav"
-            onClick={() => setOpen((v) => !v)}
+            onClick={toggleMenu}
           >
             {open ? <X size={22} aria-hidden="true" /> : <Menu size={22} aria-hidden="true" />}
           </button>
